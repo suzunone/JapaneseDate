@@ -87,7 +87,7 @@ class DateTimeCoversNothingTest extends TestCase
         ];
 
         $data = [];
-        foreach (range(2011, 2025) as $year) {
+        foreach (range(2011, 2027) as $year) {
             foreach ([1, 2] as $day) {
                 $date = sprintf('%04d-01-%02d', $year, $day);
                 foreach ($getters as $getter) {

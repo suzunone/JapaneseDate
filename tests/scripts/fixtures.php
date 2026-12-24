@@ -1,9 +1,17 @@
 <?php
 
 return [
+    '2027' => [
+        'https://science.nasa.gov/svs/moon-phase-and-libration-2027/',
+        'https://science.nasa.gov/specials/apps/dial-a-moon/jsons/years/mooninfo_2027.json',
+        'https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou271.html',
+        'https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html',
+        'https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou273.html',
+    ],
+
     '2026' => [
-        'https://svs.gsfc.nasa.gov/5587/',
-        'https://svs.gsfc.nasa.gov/vis/a000000/a005500/a005587/mooninfo_2026.json',
+        'https://science.nasa.gov/svs/moon-phase-and-libration-2026/',
+        'https://science.nasa.gov/specials/apps/dial-a-moon/jsons/years/mooninfo_2026.json',
         'https://eco.mtk.nao.ac.jp/koyomi/yoko/2026/rekiyou261.html',
         'https://eco.mtk.nao.ac.jp/koyomi/yoko/2026/rekiyou262.html',
         'https://eco.mtk.nao.ac.jp/koyomi/yoko/2026/rekiyou263.html',
